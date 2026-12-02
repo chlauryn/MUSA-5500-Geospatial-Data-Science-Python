@@ -11,7 +11,6 @@ Using exploratory spatial and network analysis, this project maps the geography 
 > *Where is Singapore's nightlife concentrated, and to what extent do these areas experience gaps in public transport accessibility during late-night hours?*
 
 ## Repository Structure
-- `notebooks/` — Jupyter notebooks and Python scripts for data cleaning, analysis, and modeling
+- `public/project/` — Jupyter notebooks and Python scripts for data cleaning, analysis, and modeling
 - `data/` — Raw and processed geospatial datasets
 - `src/` — React + Vite source code for the project website
-- `public/visuals/` — Interactive HTML maps and rendered notebook outputs
